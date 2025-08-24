@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>KallDocs</title>
+        <link rel="icon" type="image/svg" href="">
+        <script src="script.js"></script>
+    </head>
+
+    <body>
+        <header class="dinamicHeader"></header><!-- Estrutura de Cabeçalho dinâmico -> Incluso no script.js -->
+
+        <section class="main_container">
+            <aside>
+                <section class="container">
+                    <button class=""></button>
+                </section>
+            </aside>
+
+            <main>
+                <section class="container">
+                    <div class="header_container">
+                        <h1>Kall Productions</h1>
+                        <a href="">
+                            <button>Veja nossas Produções</button>
+                        </a>
+                    </div>
+                    <div class="divisor_line"></div>
+                    <div class="content_container stack">
+                        <p>O</p>
+                    </div>
+                </section>
+            </main>
+
+            <aside>
+                <section class="container">
+
+                </section>
+            </aside>
+        </section>
+
+
+        <script defer>
+            const levelBuild = 0;
+
+                // Função para construir a página dinamicamente
+                document.addEventListener("DOMContentLoaded", () => {
+                    build(levelBuild); // Chamada da função build com o parâmetro inicial
+                });
+        </script>
+    </body>
+
+    <footer class="dinamicFooter"></footer><!-- Estrutura de Rodapé dinâmico -> Incluso no script.js -->
+</html>
